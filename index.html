@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Portfolio of Shanthini K, Computer Science Engineering Student."> <title>Shanthini K | Portfolio</title> <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <nav class="glass-nav">
+        <div class="logo">Shanthini<span class="dot">.</span>K</div> <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact" class="nav-btn">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero hidden">
+        <h4>Welcome to my world</h4>
+        <h1 class="gradient-text">Shanthini K</h1> <h2 class="typing-text"><span id="typewriter"></span><span class="cursor">|</span></h2> 
+        <p>Passionate about developing efficient software solutions and building real-world applications.</p> <div class="hero-buttons">
+            <a href="#projects" class="btn outline-btn">View Projects</a>
+            <a href="#contact" class="btn glow-btn">Hire Me</a>
+        </div>
+    </header>
+
+    <section id="about" class="section hidden">
+        <h2 class="section-title">Professional Summary</h2> <p class="summary-text">Motivated Computer Science Engineering student with a strong foundation in programming, problem-solving, and core computer science concepts. Eager to contribute technical knowledge, analytical thinking, and teamwork skills in a growth-oriented organization.</p> <div class="resume-grid">
+            <div class="resume-card glass-card tilt-card">
+                <div class="card-icon">🎓</div>
+                <h3>Education</h3> <h4>Bachelor of Engineering (B.E.) – CSE</h4> <p class="highlight-text">SRM MCET | 2024 – 2028</p> <p>CGPA: 8.19</p> </div>
+            <div class="resume-card glass-card tilt-card">
+                <div class="card-icon">💼</div>
+                <h3>Industrial Internship</h3> <h4>TVS Sri Chakra Limited</h4> <p>Analyzed production workflow data and studied process optimization strategies to minimize defects and improve throughput.</p> </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section hidden">
+        <h2 class="section-title">Technical Skills</h2> <div class="skills-grid">
+            <div class="skill-box glass-card tilt-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python">
+                <span>Python</span> </div>
+            <div class="skill-box glass-card tilt-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java">
+                <span>Java</span> </div>
+            <div class="skill-box glass-card tilt-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++">
+                <span>C / C++</span> </div>
+            <div class="skill-box glass-card tilt-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL">
+                <span>MySQL</span> </div>
+            <div class="skill-box glass-card tilt-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" alt="Django">
+                <span>Django</span> </div>
+            <div class="skill-box glass-card tilt-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" alt="OpenCV">
+                <span>OpenCV</span> </div>
+            <div class="skill-box glass-card tilt-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" class="invert-img">
+                <span>GitHub</span> </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section hidden">
+        <h2 class="section-title">Featured Projects</h2> <div class="project-grid">
+            <div class="project-card glass-card tilt-card">
+                <div class="project-content">
+                    <h3>Online Voting System</h3> <p>A secure online voting platform using biometric face verification to address vulnerabilities like impersonation.</p> <div class="tech-stack">
+                        <span>Python</span> <span>Django</span> <span>OpenCV</span> <span>MySQL</span> </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section hidden">
+        <h2 class="section-title">Let's Connect</h2>
+        <div class="contact-wrapper glass-card tilt-card">
+            <form id="contact-form" class="contact-form"> 
+                <div class="input-group">
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                </div>
+                <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn glow-btn w-100">Send Message 🚀</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Shanthini K. Designed with passion.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
